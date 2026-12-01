@@ -106,7 +106,23 @@
   </form>
 
   <script>
-    // Step 3 will go here
+    const form = document.getElementById('survey-form');
+
+form.addEventListener('submit', function (event) {
+  event.preventDefault();
+
+  const name = document.getElementById('name').value;
+
+  const message = document.createElement('h2');
+  message.textContent = 'Thanks, ' + name + '!';
+
+  const note = document.createElement('p');
+  note.textContent = 'Your feedback has been received.';
+
+  form.innerHTML = '';
+  form.appendChild(message);
+  form.appendChild(note);
+});
   </script>
 </body>
 </html>
