@@ -1,1 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Survey Form</title>
+</head>
+<body>
+  <h1 id="title">Survey Form</h1>
+  <p id="description">We would love to receive your feedback about our site.</p>
 
+  <form id="survey-form" method="get">
+    <div>
+      <label id="name-label" for="name">*Name:</label>
+      <input type="text" name="name" id="name" class="input-field" placeholder="Enter your name" required>
+    </div>
+
+    <div>
+      <label id="email-label" for="email">*Email:</label>
+      <input type="email" name="email" id="email" class="input-field" placeholder="Enter your email" required>
+    </div>
+
+    <div>
+      <label id="number-label" for="number">*Age:</label>
+      <input type="number" name="age" id="number" min="1" max="125" class="input-field" placeholder="Age">
+    </div>
+
+    <div>
+      <label for="dropdown">Which best describes your current position?</label>
+      <select id="dropdown" name="current-pos" class="dropdown">
+        <option disabled selected value>Select an option</option>
+        <option value="owner-operator">Owner/Operator</option>
+        <option value="lease-operator">Lease Operator</option>
+        <option value="company-driver">Company Driver</option>
+        <option value="other">Other</option>
+      </select>
+    </div>
+
+    <div>
+      <p>*How likely are you to recommend our services?</p>
+      <label><input name="radio-buttons" value="definitely" type="radio" class="userRatings" checked> Definitely</label>
+      <label><input name="radio-buttons" value="maybe" type="radio" class="userRatings"> Maybe</label>
+      <label><input name="radio-buttons" value="likely-not" type="radio" class="userRatings"> Likely Not</label>
+    </div>
+
+    <div>
+      <p>Services that you have used in the past<br>(Check all that apply):</p>
+      <label><input name="prefer" value="tire-repair" type="checkbox" class="userRatings"> Tire repair</label>
+      <label><input name="prefer" value="oil-change" type="checkbox" class="userRatings"> Oil change</label>
+      <label><input name="prefer" value="roadside-service" type="checkbox" class="userRatings"> Road side service</label>
+    </div>
+
+    <div>
+      <label for="comments">Any Comments or Suggestions?</label>
+      <textarea id="comments" class="input-field" style="height:50px;resize:vertical;" name="comment" placeholder="Enter your comment here..."></textarea>
+    </div>
+
+    <button id="submit" type="submit">Submit</button>
+  </form>
+
+  <script>
+    // Step 3 will go here
+  </script>
+</body>
+</html>
